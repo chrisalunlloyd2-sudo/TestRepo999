@@ -4,6 +4,7 @@ from utils import data_ingestion, data_processing, data_visualization
 
 def main():
     # Data ingestion
+    """Main (function)."""
     data = data_ingestion()
     
     # Data processing
